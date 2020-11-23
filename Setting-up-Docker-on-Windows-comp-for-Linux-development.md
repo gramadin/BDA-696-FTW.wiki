@@ -13,29 +13,34 @@
 > * BIOS-level hardware virtualization support must be enabled in the BIOS settings. For more information, see [Virtualization](https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization-must-be-enabled).
  
 ## Resource
-•	Windows releases
+•	[Windows releases](https://docs.microsoft.com/en-us/windows/release-information/)
 
 > * From 2017-10-17 on
-> * KB 4043961
+> * [KB 4043961](https://support.microsoft.com/help/4043961)
 > * Version 1709 and on
 
 •	Features enabled
 
-> * Hyper-V
-> * Container compatibility
-	    Buddy may need same windows version
-> * Version troubleshooting 
+> * [Hyper-V](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
+> * [Container compatibility](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/version-compatibility)
+> * [Version troubleshooting ](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/version-compatibility) 
 
-•	SLAT check
-o	Powershell command systeminfo
-o	At the bottom all yes or already running
-•	Try with out going into BIOS
-o	If not working
+•	SLAT [check](https://social.technet.microsoft.com/wiki/contents/articles/1401.hyper-v-list-of-slat-capable-cpus-for-hosts.aspx)
+> * Powershell command systeminfo
+> * At the bottom all yes or already running
+
+•	Try without going into BIOS
+> * If not working
+
 •	BIOS settings are unique to each OEM
+
 •	Google your manufacturer
+
 •	Look for the advanced section
-o	CPU
-o	Enable setting with vm/virtual machine
-o	May have an IOMMU setting
-•	AMD calls this AMD-V
-•	Intel calls this VTd
+> * CPU
+> * Enable setting with vm/virtual machine
+> * May have an IOMMU setting
+
+•	[AMD calls this AMD-V](https://docs.fedoraproject.org/en-US/Fedora/13/html/Virtualization_Guide/sect-Virtualization-Troubleshooting-Enabling_Intel_VT_and_AMD_V_virtualization_hardware_extensions_in_BIOS.html)
+
+•	[Intel calls this VTd](https://docs.fedoraproject.org/en-US/Fedora/13/html/Virtualization_Guide/sect-Virtualization-Troubleshooting-Enabling_Intel_VT_and_AMD_V_virtualization_hardware_extensions_in_BIOS.html)
