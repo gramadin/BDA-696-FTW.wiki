@@ -49,7 +49,7 @@
 # Get Docker for Windows
 [https://docs.docker.com/docker-for-windows/install/](https://docs.docker.com/docker-for-windows/install/)
 >make sure to select the option to install needed WSL2 files
->‘Docker Desktop for Windows’ includes docker-compose 
+>‘Docker Desktop for Windows’ includes **_docker-compose_** 
 # After install log out and back in
 >I did not have to do any of the additional features on my laptop install (2020_nov_17) (ver 20H2 build 19042.630 with feature pack 120.2212.310)
 
