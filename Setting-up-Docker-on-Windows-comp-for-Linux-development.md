@@ -44,3 +44,18 @@
 •	[AMD calls this AMD-V](https://docs.fedoraproject.org/en-US/Fedora/13/html/Virtualization_Guide/sect-Virtualization-Troubleshooting-Enabling_Intel_VT_and_AMD_V_virtualization_hardware_extensions_in_BIOS.html)
 
 •	[Intel calls this VTd](https://docs.fedoraproject.org/en-US/Fedora/13/html/Virtualization_Guide/sect-Virtualization-Troubleshooting-Enabling_Intel_VT_and_AMD_V_virtualization_hardware_extensions_in_BIOS.html)
+
+***
+# Get Docker for Windows
+[https://docs.docker.com/docker-for-windows/install/](https://docs.docker.com/docker-for-windows/install/)
+>make sure to select the option to install needed WSL2 files
+>‘Docker Desktop for Windows’ includes docker-compose 
+# After install log out and back in
+>I did not have to do any of the additional features on my laptop install (2020_nov_17) (ver 20H2 build 19042.630 with feature pack 120.2212.310)
+
+### ** Previously I had to do all the following steps to get docker to function properly. **
+
+# May need to enable/get WSL 2 (Windows Subsystem for Linux)
+>[https://docs.docker.com/docker-for-windows/wsl/](https://docs.docker.com/docker-for-windows/wsl/)
+>	* enable in windows - https://docs.microsoft.com/en-us/windows/wsl/install-win10
+>	* I used the Ubuntu app from the Microsoft “store”
