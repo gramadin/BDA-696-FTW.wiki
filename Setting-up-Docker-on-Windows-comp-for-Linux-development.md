@@ -55,7 +55,7 @@
 
 ### ** Previously I had to do all the following steps to get docker to function properly. **
 
-# May need to enable/get WSL 2 (Windows Subsystem for Linux)
+# May need to get/enable WSL 2 (Windows Subsystem for Linux)
 >[https://docs.docker.com/docker-for-windows/wsl/](https://docs.docker.com/docker-for-windows/wsl/)
 >	* enable in windows - https://docs.microsoft.com/en-us/windows/wsl/install-win10
 >	* I used the Ubuntu app from the Microsoft “store”
