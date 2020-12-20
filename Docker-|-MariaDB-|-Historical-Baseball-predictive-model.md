@@ -107,4 +107,7 @@ Pick the Home Team
 ![Visualizing team stats against wins and losses](https://cdn.discordapp.com/attachments/768209621092794380/790266294305554453/unknown.png)
 ## Explore features more for relationships or lack of relationships
 ![](https://cdn.discordapp.com/attachments/768209621092794380/790269814315810837/unknown.png)
-## 
+## Branch Models into division
+Most games are held inter league (NL/AL) and weighted heavily in the teams own division (West, Central, East)
+Branching models to asses games that are/are not inter-division could refine the models to use different scenarios
+> this could replace the circadian rhythm feature since it is more often then not a game outside of division that results in a time change.
