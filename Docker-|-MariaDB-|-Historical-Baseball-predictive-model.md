@@ -9,6 +9,7 @@
 >> reproducibility and mobility
 
 # Data Wrangling Steps
+![some sql](https://cdn.discordapp.com/attachments/768209621092794380/790248209292853268/unknown.png)
 > `SQL code snip`
 
 # Features Created
