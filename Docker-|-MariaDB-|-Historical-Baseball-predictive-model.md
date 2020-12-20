@@ -1,6 +1,9 @@
 # Overview
 ## What to predict?
+> Will the Home Team win the game?
+
 ### Source
+> [Baseball data](https://teaching.mrsharky.com/data/baseball.sql.tar.gz)
 
 > Why docker?
 >> reproducibility and mobility
