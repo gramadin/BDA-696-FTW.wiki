@@ -55,6 +55,7 @@ For cases like the comparison of strikeouts to walks _K_BB_ a divide by 0 would 
 > handled by taking the average of feature over the time period the feature was observed. `avg(K)` High values would indicate solid pitching by the team.
 
 The same method was used for "negative" indicating features like walks over strikeouts _BB_K_ where a high value would indicate poor performance.
+![BB_K](https://cdn.discordapp.com/attachments/768209621092794380/790254463326879784/unknown.png)
 
 # Features Created
 ## Hypothesis
