@@ -46,6 +46,8 @@ values
 	('Washington','Washington Nationals',0);`
 ## Jet Lag effect
 > `((select time_zone from circ_rhythm cr where tbc.opponent_team_id = cr.team_id)-(select time_zone from circ_rhythm cr where tbc.team_id = cr.team_id)) as Net_Jet_Lag -- positive values are travel east negative values are travel west`
+## Dealing with Nulls
+
 
 # Features Created
 ## Hypothesis
