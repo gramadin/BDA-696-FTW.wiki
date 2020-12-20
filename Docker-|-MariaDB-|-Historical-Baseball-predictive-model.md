@@ -68,8 +68,7 @@ Before finalizing the df a few nulls were left that were labeled as regular seas
 Took the features that had random forest importance scores greater than 0.1 and group them together. Next, I assessed the top look window for each feature and created a final DataFrame that was comprised of the _best_ feature-look window combos.
 
 ![final DF](https://cdn.discordapp.com/attachments/768209621092794380/790255872986972220/unknown.png)
-## Top 5 features
-![top 5](https://cdn.discordapp.com/attachments/768209621092794380/790271216996843530/unknown.png)
+
 
 ## Hypothesis
 ### Things that effect mental function and create a mental block will impact game results
@@ -79,13 +78,19 @@ Took the features that had random forest importance scores greater than 0.1 and 
 
 ## What didn't work
 The majority of stats were poor at predicting a home team win.
+The Jet_Lag feature mirrored the home away ratio nearly exactly
 
 ### Why?
+
 
 ## What did work
-### Why?
+ Top 5 features
+![top 5](https://cdn.discordapp.com/attachments/768209621092794380/790271216996843530/unknown.png)
 
-# Evidence
+### Why?
+In most cases the longer look back window of 180 resulted in a higher raked importance compared to peers.
+This was particularly true for features at the top of the list
+
 
 # Explainable
 ## model
