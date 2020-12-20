@@ -100,3 +100,5 @@ Pick the Home Team
 # Other Thoughts, where to go from here
 ## Take a deeper look at team patterns and find the team sweet spot for a win.
 ![Visualizing team stats against wins and losses](https://cdn.discordapp.com/attachments/768209621092794380/790266294305554453/unknown.png)
+## Explore features more for relationships or lack of relationships
+![](https://cdn.discordapp.com/attachments/768209621092794380/790269814315810837/unknown.png)
