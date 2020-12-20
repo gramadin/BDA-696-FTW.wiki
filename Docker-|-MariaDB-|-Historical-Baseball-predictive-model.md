@@ -10,6 +10,7 @@
 
 # Data Wrangling Steps
 ![some sql](https://cdn.discordapp.com/attachments/768209621092794380/790248209292853268/unknown.png)
+## Creation of time zones for circadian rhythm features
 > `insert into circ_rhythm
 	(city, t_name, time_zone)
 values
