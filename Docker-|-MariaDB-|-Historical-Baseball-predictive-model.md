@@ -46,6 +46,8 @@ values
 	('Washington','Washington Nationals',0);`
 ## Jet Lag effect
 > `((select time_zone from circ_rhythm cr where tbc.opponent_team_id = cr.team_id)-(select time_zone from circ_rhythm cr where tbc.team_id = cr.team_id)) as Net_Jet_Lag -- positive values are travel east negative values are travel west`
+![Jet Lag](https://cdn.discordapp.com/attachments/768209621092794380/790263760261873674/unknown.png)
+
 ## Dealing with Nulls
 Each feature was assessed for null creation and handled on a case by case basis.
 For cases were all numerator values were also in the denominator divide by zero 
@@ -90,5 +92,7 @@ Took the features that had random forest importance scores greater than 0.1 and 
 > accuracy
 
 # Recommended method
+Pick the Home Team
 ## Why?
+
 > performance metrics
