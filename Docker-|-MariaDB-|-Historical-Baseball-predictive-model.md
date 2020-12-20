@@ -59,6 +59,7 @@ The same method was used for "negative" indicating features like walks over stri
 ![BB_K](https://cdn.discordapp.com/attachments/768209621092794380/790254463326879784/unknown.png)
 
 Before finalizing the df a few nulls were left that were labeled as regular season games that involved at least 1 non MLB team. Those rows were dropped.
+
 ![nulls](https://cdn.discordapp.com/attachments/768209621092794380/790259880610627605/unknown.png)
 
 # Features Created
