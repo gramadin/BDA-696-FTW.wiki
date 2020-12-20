@@ -58,8 +58,12 @@ For cases like the comparison of strikeouts to walks _K_BB_ a divide by 0 would 
 The same method was used for "negative" indicating features like walks over strikeouts _BB_K_ where a high value would indicate poor performance.
 ![BB_K](https://cdn.discordapp.com/attachments/768209621092794380/790254463326879784/unknown.png)
 
+Before finalizing the df a few nulls were left that were labeled as regular season games that involved at least 1 non MLB team. Those rows were dropped.
+![nulls](https://cdn.discordapp.com/attachments/768209621092794380/790259880610627605/unknown.png)
+
 # Features Created
 Took the features that had random forest importance scores greater than 0.1 and group them together. Next, I assessed the top look window for each feature and created a final DataFrame that was comprised of the _best_ feature-look window combos.
+
 ![final DF](https://cdn.discordapp.com/attachments/768209621092794380/790255872986972220/unknown.png)
 
 ## Hypothesis
