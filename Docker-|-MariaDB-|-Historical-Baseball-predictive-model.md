@@ -94,13 +94,14 @@ This was particularly true for features at the top of the list
 
 # Random Forest
 > ~50%
+Needs to be calibrated to get a refined accuracy
 
 ![](https://cdn.discordapp.com/attachments/768209621092794380/790274108738764810/unknown.png)
 # Recommended method
 Pick the Home Team
 ## Why?
 
-> performance metrics
+> Model mirrors the home team winning likelihood.
 
 # Other Thoughts, where to go from here
 ## Take a deeper look at team patterns and find the team sweet spot for a win.
