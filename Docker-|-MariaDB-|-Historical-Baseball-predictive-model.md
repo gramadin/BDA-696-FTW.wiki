@@ -59,6 +59,9 @@ The same method was used for "negative" indicating features like walks over stri
 ![BB_K](https://cdn.discordapp.com/attachments/768209621092794380/790254463326879784/unknown.png)
 
 # Features Created
+Took the features that had random forest importance scores greater than 0.1 and group them together. Next, I assessed the top look window for each feature and created a final DataFrame that was comprised of the _best_ feature-look window combos.
+![final DF](https://cdn.discordapp.com/attachments/768209621092794380/790255872986972220/unknown.png)
+
 ## Hypothesis
 ### Things that effect mental function and create a mental block will impact game results
 #### Separate the Away game and Home Game and then compare via difference or ratio
