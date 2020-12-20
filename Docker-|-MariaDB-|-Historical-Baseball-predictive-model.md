@@ -68,6 +68,8 @@ Before finalizing the df a few nulls were left that were labeled as regular seas
 Took the features that had random forest importance scores greater than 0.1 and group them together. Next, I assessed the top look window for each feature and created a final DataFrame that was comprised of the _best_ feature-look window combos.
 
 ![final DF](https://cdn.discordapp.com/attachments/768209621092794380/790255872986972220/unknown.png)
+## Top 5 features
+![top 5](https://cdn.discordapp.com/attachments/768209621092794380/790271216996843530/unknown.png)
 
 ## Hypothesis
 ### Things that effect mental function and create a mental block will impact game results
@@ -76,6 +78,8 @@ Took the features that had random forest importance scores greater than 0.1 and 
 > Does the same model method give similar results when assessed for win @ home and win @ away?
 
 ## What didn't work
+The majority of stats were poor at predicting a home team win.
+
 ### Why?
 
 ## What did work
